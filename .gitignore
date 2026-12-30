@@ -1,0 +1,9 @@
+/rom/
+/build/
+/work/
+/dist/
+/.venv/
+/Blue-Forest*/
+/tools/opera/
+.DS_Store
+__pycache__/

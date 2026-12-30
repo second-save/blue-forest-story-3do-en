@@ -1,0 +1,5 @@
+- emulator-qa.md: opera-libretro works headless through ctypes; DRAM is native-endian words, swap on peek and poke.
+- emulator-qa.md: with a dialogue box open, script commands can be poked at the interpreter's pointer: warps, shops and battles without a debug build. Close the box and portraits first, as scripts do.
+- emulator-qa.md: a savestate taken with a box open swallows the first button press.
+- emulator-qa.md: libretro cores in a process pool: one game per process (max_tasks_per_child=1), else the last game's RAM is still there and code patches land before the new one loads.
+- platform (3DO): signed discs must be signed again (`3dt sign`); savestates keep the old launchme and WINDOW.WIN.

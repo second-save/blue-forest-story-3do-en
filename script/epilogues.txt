@@ -1,0 +1,193 @@
+# END.TXT: [pages], blank-line separated paragraphs; wrapped to the text column by tools/tables.py
+# Endings, by number: pages shown in order
+0: scars-suzuna+village rakjit-wanders
+1: scars-suzuna+forest rakjit-wanders
+2: fades rakjit-headwoman latona-agent
+3: fades three-seek ikshvaku-fails
+4: rakjit-marriage suzuna-vow ikshvaku-fails
+5: suzuna-temple returns-with-rakjit
+6: suzuna-temple returns rakjit-alone
+7: vanish
+8: suzuna-vow returns rakjit-elbethorn latona-keeps-house
+9: rakjit-marriage suzuna-island latona-leaves
+10: rakjit-marriage suzuna-fighter elbethorn-general
+11: suzuna-vow stay-with-shuline
+12: mad-king
+
+[scars-suzuna]
+At the end of the battle with his father, Valerus put an end to the fate he was born to.
+
+Yet the demon mark carved into his body would torment him for the rest of his life.
+
+But Suzuna was there, close by his side, and her presence eased the pain.
+
+[village]
+The two took their leave of Shuline and went home, where they were married with the blessing of the whole village.
+
+The memory of battle became a tale of the distant past, handed down to their children.
+
+In time Valerus succeeded Temzen as headman. Joining hands with Suzuna, he led the village to a modest prosperity.
+
+[rakjit-wanders]
+Rakjit left Rankar Island with Latona and set out on a journey.
+
+When Ikshvaku heard of it, he went along with them.
+
+And so the three fought the Blight in every corner of Shriweba.
+
+What became of them after that is uncertain. But all across the land, people still tell the legend of the swordswoman who never stopped fighting the Blight.
+
+[forest]
+Later, the two of them visited the Blue Forest.
+
+The Forest King was not pleased to see Valerus, who carried the blood of demons. But Suzuna's pleas moved her heart, and she allowed them to live in the forest.
+
+In the Blue Forest, where nature breathes in all its harshness, Valerus lived close beside Suzuna, and there he gained the peace he had never been able to find in the world of men.
+
+[fades]
+At the end of the battle with his father, Valerus put an end to the fate he was born to.
+
+Yet the demon mark carved into his body slowly ate away at him.
+
+Sensing that his death was near, Valerus set out alone for Wind's End Isle, and was never heard from again.
+
+That day, a fisherman passing near Wind's End Isle, later known as Wind's Source Isle, saw a single red bird take flight from that lifeless island.
+
+So it is written in the chronicles of the Temple of the Star King.
+
+[rakjit-headwoman]
+After Valerus disappeared, Suzuna comforted the grieving Rakjit, and together they went home to the village.
+
+Thanks to Suzuna, and to the father who welcomed her warmly, Rakjit little by little regained her cheer.
+
+Later Rakjit succeeded Temzen as village headwoman.
+
+And together with Suzuna, she went on protecting the village.
+
+[latona-agent]
+Latona followed Rakjit when she left Rankar Island for the village of her birth. But there, people's cold treatment left her wounded.
+
+It was Shuline who gave her a warm welcome.
+
+Taken in by Shuline, Latona now races across Shriweba as a secret agent with Ikshvaku, while the signs of war grow ever stronger.
+
+[three-seek]
+After Valerus disappeared, Rakjit, Suzuna and Latona quietly set out on a journey.
+
+Shuline did all she could to find them, but no trace of the three ever came to light.
+
+In time their journey became a legend told in many lands:
+
+the legend of three travelers who wander Shriweba, searching for a loved one who was turned into a bird...
+
+[ikshvaku-fails]
+Ikshvaku stayed on with Shuline, and with his comrades he flies all over the land on her behalf.
+
+But he goes on bungling things as he always has, and thanks to him, they say, not a day went by in Northcastle without Shuline's angry shouts.
+
+[rakjit-marriage]
+After the battle, Valerus and Rakjit visited the Last Monastery.
+
+There, before the now crumbled statue of the Wind King, they swore eternal love.
+
+Later the two went home and were married with the blessing of the villagers.
+
+Valerus succeeded Temzen as headman, and joining hands with Rakjit, he governed the village in peace.
+
+[suzuna-vow]
+After the battle with the Wind King, Suzuna formally entered the Temple of the Star King and devoted her whole life to the faith.
+
+It was to honor the vow she had made in exchange for power: to serve as a shrine maiden of the Star King.
+
+Today, too, Suzuna hides the feelings locked in her heart behind a lonely smile, and offers her prayers to the Star King...
+
+[suzuna-temple]
+Suzuna and Valerus had come to know each other's hearts. But after the battle she formally entered the Temple of the Star King and devoted her whole life to the faith.
+
+It was to honor the vow she had made in exchange for power: to serve as a shrine maiden of the Star King.
+
+With her love for Valerus locked in her heart, she gave everything she had to her faith in the Star King.
+
+[returns-with-rakjit]
+Learning of Suzuna's resolve, Valerus made up his mind to watch over her all his life.
+
+He had once taken his leave of Shuline, but for this he let her persuade him, and entered her service again.
+
+Rakjit too had gone home for a time, but a peaceful life left her unfulfilled, and she came to join Shuline.
+
+And so the two of them fight on beside Ikshvaku in Shriweba, where the signs of war grow ever stronger.
+
+[returns]
+Learning of Suzuna's resolve, Valerus made up his mind to watch over her all his life.
+
+He had once taken his leave of Shuline, but for this he let her persuade him, and entered her service again.
+
+And so Valerus fights on beside Ikshvaku in Shriweba, where the signs of war grow ever stronger.
+
+[rakjit-alone]
+Rakjit understood that Valerus's heart belonged to Suzuna, and she vanished from his life.
+
+In search of a place where she belongs, she travels on and on, without end...
+
+[vanish]
+Shuline asked them to stay, but Valerus and Rakjit took their leave of her and set out on a journey together.
+
+As if looking back on lives that had been led by destiny, they retraced, one by one, the roads they had traveled.
+
+Then they set off for the Last Monastery, and were never heard from again.
+
+No one has seen the two of them since.
+
+[rakjit-elbethorn]
+Rakjit went back to Rankar Island. There she accepted a roundabout proposal from Elbethorn, and became his wife.
+
+So Rakjit withdrew from battle for a time, but later she returned as Elbethorn's second-in-command.
+
+Elbethorn treats Rakjit just as he always has. But now that their hearts are one, she can see that behind that manner of his there was always kindness toward her.
+
+[latona-keeps-house]
+Rakjit is no better at housework now that she is married, so Latona runs the whole household in her place.
+
+She has become a housekeeper through and through, but it seems to suit her better than fighting:
+
+every day she cooks, washes and cleans, and looks happy doing it.
+
+[suzuna-island]
+Suzuna had gone home with Valerus and the others. But once Valerus and Rakjit were married, she went to the Blue Forest to continue her training.
+
+Later she crossed to Rankar Island all alone, to make green things take root in its barren soil with the skills she had learned from the Forest King's daughters.
+
+The demons laughed at her. Only Elbethorn showed her any understanding, and he went on supporting her as her closest ally.
+
+[latona-leaves]
+Latona followed Rakjit when she left Rankar Island for the village of her birth. But when she saw Rakjit's happy smile, she knew that her own duty was done.
+
+After that, for reasons known only to herself, she went to stay with Shuline.
+
+Now she races across Shriweba as a secret agent with Ikshvaku, while the signs of war grow ever stronger.
+
+[suzuna-fighter]
+Suzuna, her gift for the fighting arts now in full bloom, stayed on with Shuline and spends her days training to reach still greater heights.
+
+Ikshvaku was her instructor at first, but these days he seems to be well and truly under her thumb.
+
+The sight of Suzuna chasing Ikshvaku around is now one of the attractions of Northcastle.
+
+[elbethorn-general]
+Back on Rankar Island, Elbethorn succeeded Agastya as general of the demon army.
+
+His talk of friendship with humans makes him a heretic among the demons, yet all his life he worked as a bridge between demons and humankind.
+
+Latona serves as his aide, following him like a shadow.
+
+[stay-with-shuline]
+Valerus and Rakjit had come to know each other's hearts in the midst of battle. But they turned their backs on a life of peace, and stayed in Northcastle as Shuline's retainers.
+
+And while they spend their days in battle, they go on watching over Suzuna in the Temple of the Star King.
+
+[mad-king]
+Valerus had killed Shuline, and was hunted by those who had once been his friends.
+
+Perhaps to protect himself, he became a follower of Sangarabargi. The Curse King, leader of the Sangara Three, saw promise in him, and he went to work in the shadows as his henchman.
+
+Thus was born the Mad King, one of the Sangara Four.

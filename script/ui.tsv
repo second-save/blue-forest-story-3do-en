@@ -1,0 +1,209 @@
+# launchme strings, by file offset. "offset<TAB>en": wherever that Japanese string is drawn, "@offset<TAB>en": this place only.
+2144	Surprise attack!
+221c	Ambushed!
+24e8	
+24ec	broke!
+259c	's party
+25a8	got away!
+25e8	was defeated.
+2618	won the battle!
+2798	EXP
+27a0	Gold
+@27a8	
+27ac	gained!
+@28ac	's
+28b0	level went up!
+@2a10	 learned
+2a1c	
+987c	Escape failed!
+a0c0	Escape
+a1dc	Guard
+30480	(High)
+3048c	(Middle)
+30498	(Low)
+304a4	(Quickdraw)
+304b0	(Two Swords)
+304bc	(Guard)
+304c8	(Throw)
+304d4	(Cheer)
+304e0	(Prayer)
+304ec	(Magic)
+304f8	(Escape)
+30504	(Items)
+30950	All
+36728	Fine
+36740	Pain
+3674c	Possessed
+37c0c	Footrace, My Love
+37c20	Goodbye, Bungee
+37c34	Life Is a Trampoline
+37c48	Speak Up for Yourself
+37c5c	Cut Loose, Youth!
+37c70	How a Drill Feels
+37c80	A Paper-Thin Life
+381cc	Load
+381d4	Save
+381e0	Empty
+383c4	You can't save
+383dc	here.
+3873c	The game could not
+24f8	be saved.
+38758	Game saved.
+38768	Load this file?
+38778	Save to this file?
+38a0c	Quit the game?
+3996c	(Items)
+39c24	You have nothing.
+@3a7d0	:
+3a7d4	 - use it?
+3a7d6	Use it?
+3ac10	It had no effect.
+3ac84	 used.
+3b464	can't be thrown away.
+3b474	It's equipped.
+3b488	Is that all right?
+@3b548	:
+3b54c	throw it away?
+3b704	Thrown away.
+3b7ec	Retry this battle?
+3bd14	Our Separate Paths
+3bd28	In the Forest's Embrace
+3bd3c	Those Left Behind
+3bd4c	Where the Wind Goes
+3bd58	A Prayer to the Stars
+3bd64	Forbidden Love
+3bd74	Sorrowful Sisters
+3bd80	Two Pilgrims
+3bd90	When Love Dawns
+3bda0	Trusting in the Future
+3bdb0	Today Leads to Tomorrow
+3bdc4	Born Under a Strange Star
+3bf70	(Epilogue)
+3c64c	Which hero will you
+3c660	begin the game with?
+3cae0	Blue Forest Story
+3caf8	~Seal of the Wind~
+3cb08	Valerus - End of Prologue
+3cb68	Rakjit - End of Prologue
+3cdc8	You were a very
+3cddc	girl.
+3cdec	boy.
+3cf04	Go on to the main story?
+3d16c	What kind of child
+3d180	were you?
+3defc	That password is wrong.
+3e188	Someday, you will
+3e1a0	meet this person.
+3e1b4	What words come to
+3e1cc	mind when you see
+3a7dc	this person?
+3ed34	(Info)/
+3ed40	(Buy)/
+3fd24	(Sell)/
+3f6ac	You can't afford that.
+3f6c0	You can't carry any more.
+@3f8cc	:
+3f8d0	buy it?
+3f8dc	owned
+3fa74	Thank you very much.
+3fe24	You have nothing to sell.
+4022c	We can't buy that.
+@4034c	:
+40350	sell it?
+408bc	Got no business? Get lost!
+40d78	To strengthen that,
+40d90	bring me
+40d9c	first.
+40e58	Want this one stronger?
+40e70	That takes %d gold.
+40e80	Come back with it.
+40f88	Hand it over.
+41168	Good as new. Better!
+41f70	(Armor)
+41f7c	(Weapons)
+@42580	:
+42584	take it off?
+42600	Another member already
+426d8	Equip it?
+42778	You can't take it off:
+42790	you would be carrying
+427a8	too many items.
+42b14	Equipped.
+42b24	Taken off.
+42bd0	You have no armor.
+42be8	You have no weapons.
+43850	 - use it
+43970	Use it on everyone
+43980	Use it on yourself
+474a8	There is not enough
+474c0	free space in the
+3df0c	backup memory.
+4758c	Delete save data to
+475a4	make room?
+475b4	Need %4d bytes
+4787c	You won't be able to
+47894	save. Start the game
+@478a8	anyway?
+3e2cc	THWARTED LOVE
+3e2dc	THWARTED LONGING
+3e2f0	THWARTED BOND
+3e304	THWARTED PAIR
+3e318	FLEETING LOVE
+3e328	FLEETING LONGING
+3e33c	FLEETING BOND
+3e350	FLEETING DREAM
+3e360	STEADFAST LOVE
+3e370	STEADFAST LONGING
+3e384	STEADFAST BOND
+3e398	STEADFAST TIES
+3e3a8	FORSAKEN LOVE
+3e3b8	FORSAKEN LONGING
+3e3cc	FORSAKEN BOND
+3e3e0	FORSAKEN HEART
+3e3f4	UNNOTICED LOVE
+3e404	UNNOTICED LONGING
+3e414	UNNOTICED BOND
+3e424	UNNOTICED HEART
+3e434	LINGERING LOVE
+3e444	LINGERING LONGING
+3e458	LINGERING BOND
+3e46c	LINGERING HEART
+3e480	DISTANT LOVE
+3e490	DISTANT LONGING
+3e4a0	DISTANT BOND
+3e4b0	DISTANT HEART
+3e4c0	FATED LOVE
+3e4d0	FATED PARTNER
+3e4e4	FATED PAIR
+3e4f8	FATED PERSON
+3e508	SECRET LOVE
+3e514	SECRET LONGING
+3e524	SECRET BOND
+3e534	SECRET HEART
+3e544	STRAYING LOVE
+3e554	STRAYING LONGING
+3e568	STRAYING BOND
+3e57c	STRAYING HEART
+3e590	UNTOUCHED LOVE
+3e5a0	UNTOUCHED LONGING
+3e5b4	UNTOUCHED BOND
+3e5c8	UNTOUCHED HEART
+3e5dc	STRANGE LOVE
+3e5ec	STRANGE LONGING
+3e5fc	STRANGE TIES
+3e610	STRANGE FATE
+3e624	ACHING LOVE
+3e634	ACHING LONGING
+3e644	ACHING BOND
+3e654	ACHING HEART
+3cbe0	CONSIDERATE
+3cbf4	FEARSOME
+3cc04	LIVELY
+3cc16	GLOOMY
+3cc24	SOFTHEARTED
+3cc3a	HOTHEADED
+3cc4a	BRAVE
+3cc58	BROODING
+3cc14	GLOOMY
+3cc38	HOTHEADED
+3cc48	BRAVE

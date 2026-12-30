@@ -1,0 +1,391 @@
+# names in the battle and item tables. Items: the build adds the grade digit 1-5.
+# moves
+斬り下ろし	Downward Cut
+斬り払い	Sweeping Cut
+居合斬り	Quickdraw
+突き	Thrust
+防御	Guard
+烈震撃	Raging Quake
+金剛震撃	Adamant Quake
+風刃空破斬	Wind Blade
+旋風陣	Whirlwind Form
+気魂斬	Spirit Cut
+龍胴撃破	Dragon Breaker
+双龍飛翔	Twin Dragon Flight
+二天の太刀	Two Heavens Blade
+十二龍咬呀	Twelve Dragon Bite
+六龍咬呀	Six Dragon Bite
+虎王疾殺舞	Tiger King's Dance
+孤月回天舞	Lone Moon Dance
+流水の陣	Flowing Water Form
+突破の太刀	Breakthrough Blade
+猪突の太刀	Boar Rush Blade
+燕返しの陣	Swallow Return
+投げ	Throw
+金剛念撃	Adamant Will
+死燕	Death Swallow
+心眼の太刀	Mind's Eye Blade
+分身の術	Shadow Clone
+回転の太刀	Spinning Blade
+変わり身	Substitute
+応援	Cheer
+祈り	Prayer
+閃手	Flash Hand
+羅掌	Rakshasa Palm
+硬化の息吹	Hardening Breath
+雷閃舞撃	Thunderflash Dance
+硬鎧徹衝破	Armor Piercer
+双龍蹴	Twin Dragon Kick
+手刀	Hand Chop
+下段蹴り	Low Kick
+羅刹斬	Rakshasa Cut
+減殺陣	Damping Form
+闘鬼天翔	War Demon Flight
+破風の太刀	Windbreaker Blade
+雷龍縛虎剣	Tiger-Binding Bolt
+烈火斬	Blazing Cut
+断空破砕斬	Sky Shatter
+飛燕鳳凰殺	Phoenix Swallow
+# spells
+衝撃弾	Shock Bolt
+衝撃圧	Shock Wave
+魔風衝撃破	Demon Wind Blast
+刃の旋風	Blade Whirlwind
+鋭利断空	Keen Vacuum
+稲妻の剣	Lightning Sword
+風の防御	Wind Guard
+火炎弾	Fire Bolt
+溶岩弾	Lava Bolt
+爆炎誘導	Guided Blaze
+熱核爆裂塊	Fusion Burst
+眠りの律動	Rhythm of Sleep
+岩斬力刃	Rock-Cut Edge
+硬化防護	Hardening
+毒物排出	Purge Poison
+地の恵み	Earth's Blessing
+地影捕縛	Shadow Snare
+魔王弾	Demon King Bolt
+不浄爆散	Unclean Burst
+天精招来	Summon Sky Spirit
+反射向上	Quicken
+神聖加護	Holy Protection
+絶対防護	Absolute Guard
+献身治癒	Devoted Healing
+完全治癒	Full Healing
+念気斬	Spirit Edge
+降魔対抗	Ward off Blight
+生命蘇生	Resurrection
+生命回復	Restore Life
+呪文抑制	Silence
+必殺の一撃	Deathblow
+黒の風	Black Wind
+# enemies
+犬ゴブリン	Dog Goblin
+ゴブリン	Goblin
+角ゴブリン	Horned Goblin
+闇ゴブリン	Dark Goblin
+トカゲ族	Lizardman
+紅トカゲ族	Red Lizardman
+闇トカゲ族	Dark Lizardman
+肉食猿	Killer Ape
+森鬼	Forest Ogre
+魔人	Fiend
+陸貝	Land Clam
+ハッグ	Hag
+プテーラ	Ptera
+クダラガ	Kudaraga
+飛行魔	Flying Demon
+グール	Ghoul
+屍鬼王	Corpse King
+ゾロリゾロリ	Skitter Skitter
+草原の悪夢	Prairie Nightmare
+ゾンビゴレム	Zombie Golem
+ガーゴイル	Gargoyle
+ガーゴレム	Gargolem
+デヴィア	Devia
+降魔デヴィア	Blight Devia
+オボロ	Oboro
+ヌルリヌルリ	Slimy Slime
+毒ヌルリ	Poison Slime
+邪霊	Evil Spirit
+変異獣	Mutant Beast
+ゾンビ	Zombie
+ゾンビ戦士	Zombie Warrior
+ガイコツ	Skeleton
+ガイコツ戦士	Bone Warrior
+幽霊	Ghost
+死神	Reaper
+ドロドロ	Gooey Goo
+大ナメクジ	Giant Slug
+狼	Wolf
+虎	Tiger
+田亀	Snapping Turtle
+ラクジット	Rakjit
+エルベトーン	Elbethorn
+シュライン	Shuline
+サヴァタージ	Savataj
+マハーダル	Mahadal
+剣王	Sword King
+呪王	Curse King
+妖王	Phantom King
+ハールーシャ	Harusha
+ゴロツキ	Thug
+素浪人	Ronin
+闇族戦士	Dark Warrior
+闇族道士	Dark Adept
+闇族狂戦士	Dark Berserker
+闇族魔道士	Dark Mage
+司教	Priest
+大司教	High Priest
+黒僧兵	Black Monk
+親衛黒僧兵	Black Guard
+近衛黒僧兵	Black Elite
+修行者	Ascetic
+修験者	Mountain Ascetic
+ヴァルエルス	Valerus
+ラセツ	Rakshasa
+降魔龍	Blight Dragon
+雷獣	Thunder Beast
+サーラ	Sara
+風王	Wind King
+ラクジ	Rakji
+木人零式	Dummy Zero
+木人零式改	Dummy Zero Mk II
+暗黒無双菩薩	Dark Bodhisattva
+影	Shadow
+番人	Watchman
+番犬	Watchdog
+# enemy attacks
+振回棒	Club Swing
+殴突骸	Bone Bash
+旋風斧	Whirling Axe
+血飛斧	Blood Axe
+大旋風斧	Great Whirling Axe
+大血飛斧	Great Blood Axe
+回転槍	Spinning Spear
+輪廻転槍	Samsara Spear
+邪鉾	Wicked Halberd
+輪廻羅槍	Samsara Lance
+無常回転槍	Fleeting Spear
+大棍棒	Great Club
+殴振大環	Ring Smash
+接合大環	Ring Lock
+滅死招雷	Deadly Lightning
+魔蘇回復	Dark Revival
+噛觜贔	Gnaw
+毒液	Venom
+引裂鉈	Rending Cleaver
+毒息	Poison Breath
+八つ裂き輪	Dismembering Ring
+鋭嘴突	Sharp Beak
+刺突槍	Piercing Spear
+飛翔戟	Flying Halberd
+死突槍	Deadly Spear
+毒手	Poison Hand
+爪牙	Claw and Fang
+痺手	Numbing Hand
+かぶりつく	Bite
+バタバタ	Flap Flap
+倒裂尾	Barbed Tail
+夢破喰	Dream Eater
+眼球投射	Eyeball Shot
+回転手刀	Spinning Chop
+腹中忌爆	Belly Bomb
+目爆弾	Eye Bomb
+腹大砲	Belly Cannon
+引っ掻き	Scratch
+硬化打撃	Hardened Blow
+暗殺剣	Assassin's Blade
+疾走滅殺	Sprint Kill
+必殺剣	Killing Blade
+狂駆必殺	Mad Dash Kill
+縛り玉	Binding Orb
+鋭手羅刃	Razor Hand
+付着粘液	Sticky Slime
+邪念帯	Evil Thought
+吐魔屠	Vile Vomit
+体力喰奪	Devour Life
+噛みつき	Chomp
+体当り	Body Slam
+突立刃	Blade Stab
+死誘刺	Death's Lure
+地獄突き	Hell Thrust
+地獄斬り	Hell Slash
+魔帯縛り	Demon Binding
+死魂噴射	Dead Soul Spray
+首刈鎌	Head Reaper
+呪死吸魂	Soul Drain
+口中蟲	Mouth Worms
+眠粘液	Sleep Slime
+甲塊衝打	Shell Bash
+生気吸引	Life Drain
+居合	Quickdraw
+流麗死突	Graceful Thrust
+幻影飛翔戟	Phantom Halberd
+地影補縛	Shadow Snare
+死者復活	Raise Dead
+体力吸引	Drain Life
+肉腫分離	Tumor Split
+魔気放散	Demon Miasma
+怪光線	Eerie Beam
+邪竜変体	Dragon Form
+捕縛心操	Mind Snare
+滅飛鳥の舞	Deadly Bird Dance
+柳流風舞	Willow Wind Dance
+大打割	Mighty Cleave
+大打突	Mighty Thrust
+大打撃	Mighty Blow
+宝天割	Treasure Cleave
+宝中突	Treasure Thrust
+宝奥撃	Treasure Strike
+宝空振	Treasure Swing
+死葬割	Funeral Cleave
+死招突	Death Thrust
+死念撃	Death Will
+木の葉打ち	Leaf Strike
+流星蹴	Meteor Kick
+乱舞拳	Wild Dance Fist
+熊殺し	Bear Killer
+虎殺し	Tiger Killer
+獅子殺し	Lion Killer
+皆殺し	Kill Them All
+羅殺飛撃	Flying Slaughter
+血染爪	Bloodstained Claw
+白髪三千丈	Endless White Hair
+双頭打突	Twin Head Butt
+瘴気発散	Foul Vapors
+炎焼殺尽	Incinerate
+破天雷	Heaven's Thunder
+大地波	Earth Wave
+鋭鎗回天	Whirling Spear
+鈎鋏	Hooked Claw
+蟲	Insects
+導眠液	Sleep Fluid
+隕石招来	Call Meteorite
+降魔核	Blight Core
+惑星招来	Call Planet
+蒸殺噴舞	Steaming Spray
+木人剣	Wooden Sword
+木駈斬殺	Wooden Rush
+地蔵体当り	Jizo Body Slam
+地蔵落下	Jizo Drop
+地蔵魔法	Jizo Magic
+暗黒旋風	Dark Whirlwind
+鏡返し	Mirror Return
+大パンチ	Mega Punch
+大目玉	Mega Glare
+おならプー	Pfft! Fart
+ピリピリ	Zap Zap
+# items
+刃輪	Bladed Ring
+戦刃輪	War Ring
+短剣	Dagger
+小剣	Short Sword
+長剣	Long Sword
+大剣	Great Sword
+刺突剣	Estoc
+円月剣	Moon Blade
+広刃剣	Broadsword
+細刃剣	Rapier
+斬首剣	Executioner
+斬馬剣	Horsecutter
+野太刀	Field Blade
+無銘の刀	Unsigned Blade
+小太刀	Kodachi
+贋作刀	Counterfeit
+名工の刀	Master's Blade
+龍仙刀	Dragon Hermit
+ファガタ刀	Fagata Blade
+天神の剣	Tenjin Sword
+魔龍の牙	Dragon Fang
+壊れた武器	Broken Weapon
+竹刀	Bamboo Sword
+番人の手袋	Watch Glove
+綿の服	Cotton Clothes
+革の服	Leather Clothes
+綿甲	Padded Vest
+革甲	Leather Vest
+革短甲	Leather Corslet
+銅短甲	Bronze Corslet
+鉄短甲	Iron Corslet
+革胴甲	Leather Cuirass
+銅胴甲	Bronze Cuirass
+鉄胴甲	Iron Cuirass
+革具足	Leather Armor
+銅具足	Bronze Armor
+鉄具足	Iron Armor
+銅鎖鎧	Bronze Mail
+鉄鎖鎧	Iron Mail
+銅鱗鎧	Bronze Scale
+鉄鱗鎧	Iron Scale
+神衣	Divine Robe
+鎖帷子	Chain Shirt
+式正鎧	Formal Armor
+魔装鎧	Demonic Armor
+隠密装束	Shadow Garb
+神武鎧	Sacred Armor
+竹胴	Bamboo Guard
+黒緑の鎧	Jade Armor
+壊れた防具	Broken Armor
+青森散	Greenwood Powder
+清空散	Clear Sky Powder
+精気散	Vigor Powder
+金泉涌丸	Gold Spring Pill
+金明光丸	Gold Light Pill
+金命救丸	Gold Life Pill
+牙抜散	Fang-Draw Powder
+裂破散	Unbind Powder
+起床散	Wake-Up Powder
+天翔散	Skyward Powder
+春生散	Springtime Powder
+牙精神丸	Fang-Draw Pill
+切断操丸	Unbind Pill
+喧騒雷丸	Wake-Up Pill
+天快神丸	Skyward Pill
+春来放丸	Springtime Pill
+無双鳳凰丸	Phoenix Pill
+強烈皇帝丸	Emperor Pill
+霊の呪文玉	Spirit Orb
+風の呪文玉	Wind Orb
+嵐の呪文玉	Storm Orb
+火の呪文玉	Fire Orb
+魔の呪文玉	Demon Orb
+幻視の薬	Vision Potion
+祝福の薬	Blessing Potion
+当たる塗薬	Sure-Hit Salve
+チタの黒焼	Charred Chita
+強薬	Strong Medicine
+弱薬	Weak Medicine
+おむすび	Rice Ball
+超おむすび	Super Rice Ball
+梅干しの種	Plum Stone
+テント	Tent
+邪印逃壁	Evil Seal Orb
+飛向光壁	Skylight Orb
+祝福の鈴	Blessed Bell
+名工の血	Smith's Blood
+龍の涙	Dragon's Tear
+鉄固石	Iron Hardstone
+強化鎖	Reinforced Chain
+亜神のお札	Demigod Charm
+絹のマント	Silk Cloak
+降魔石の雫	Blightstone Drop
+黒咫の羽	Black Crow Feather
+暗黒無双棍	Dark Peerless Rod
+亜神の鍵	Demigod Key
+神王の鍵	God-King Key
+真王の鍵	True King Key
+簡易テント	Simple Tent
+魔龍の珠	Demon Dragon Orb
+# starting equipment
+小刀	Knife
+麻服	Linen Clothes
+懐刀	Pocket Knife
+魔服	Demon Clothes
+片手鍋	Saucepan
+割烹着	Apron
+皇帝拳	Emperor Fist
+道着	Training Garb
+隠服	Shadow Clothes
+着流し	Casual Kimono
+闇服	Dark Clothes
